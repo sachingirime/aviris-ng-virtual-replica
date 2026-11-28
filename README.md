@@ -64,7 +64,7 @@ The model preserves spectral shape and perceptual features well, as the low SAM 
 
 ## Dataset
 
-The 8-band AVIRIS-NG dataset (56 tiles: 50 train, 6 test, about 0.5 GB) is openly available under CC0:
+The 8-band AVIRIS-NG dataset (56 tiles: 50 train, 6 test, about 0.5 GB) is openly available under CC0. Its tiles are a subset of the **STARCOP** dataset ([Růžička et al., 2023](https://doi.org/10.1038/s41598-023-44918-6); [Zenodo](https://doi.org/10.5281/zenodo.7863343)), restacked into 8-band GeoTIFFs and resized to 512 × 512.
 
 - **Dryad (recommended, citable):** https://doi.org/10.5061/dryad.msbcc2gbt
 - **Kaggle mirror:** https://www.kaggle.com/datasets/sachingiri348/aviris-ng-hyperspectral-data
@@ -120,6 +120,8 @@ python grss_generation_physics_test.py --lib_path spe_grss_75.mat --model_epoch 
 ## Acknowledgements
 
 This code builds on **[PDASS](https://github.com/liuliqin/PDASS-Physics-informed-HSI-Synthesis-with-Deep-CGAN)** by Liu *et al.*, *"Physics-informed hyperspectral remote sensing image synthesis with deep conditional generative adversarial networks"*, IEEE TGRS 2022. We adapted it to AVIRIS-NG with a USGS spectral library, matched-filter, SAM and spectral-correlation losses, and SNR-calibrated noise. Please also cite their work.
+
+The AVIRIS-NG tiles come from the [STARCOP](https://github.com/spaceml-org/STARCOP) dataset (Růžička *et al.*, Scientific Reports 2023).
 
 This work was supported by the **Center for Methane Emission Research and Innovation (CMERI)** through the Climate Action Seed Funds grant (2023–2026) at UC Merced.
 
