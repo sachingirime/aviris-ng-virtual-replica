@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the paper below."
+title: "AVIRIS-NG-Like Smart Virtual Remote Sensing via Spectra-Aware Physics Informed GANs"
+authors:
+  - family-names: Giri
+    given-names: Sachin
+  - family-names: Krzysiak
+    given-names: Rafal
+  - family-names: Hollenbeck
+    given-names: Derek
+  - family-names: Chen
+    given-names: YangQuan
+preferred-citation:
+  type: conference-paper
+  title: "AVIRIS-NG-Like Smart Virtual Remote Sensing via Spectra-Aware Physics Informed GANs"
+  authors:
+    - family-names: Giri
+      given-names: Sachin
+    - family-names: Krzysiak
+      given-names: Rafal
+    - family-names: Hollenbeck
+      given-names: Derek
+    - family-names: Chen
+      given-names: YangQuan
+  collection-title: "Proceedings of the ASME 2025 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference (IDETC-CIE2025)"
+  publisher:
+    name: American Society of Mechanical Engineers
+  year: 2025
+  doi: "10.1115/DETC2025-168671"
+references:
+  - type: dataset
+    title: "AVIRIS-NG-like smart virtual remote sensing via spectra-aware physics informed GANs"
+    authors:
+      - family-names: Giri
+        given-names: Sachin
+    publisher:
+      name: Dryad
+    year: 2025
+    doi: "10.5061/dryad.msbcc2gbt"
+  - type: article
+    title: "Physics-informed hyperspectral remote sensing image synthesis with deep conditional generative adversarial networks"
+    authors:
+      - family-names: Liu
+        given-names: Liqin
+      - family-names: Li
+        given-names: Wenyuan
+      - family-names: Shi
+        given-names: Zhenwei
+      - family-names: Zou
+        given-names: Zhengxia
+    journal: "IEEE Transactions on Geoscience and Remote Sensing"
+    volume: 60
+    year: 2022

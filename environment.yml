@@ -1,0 +1,36 @@
+name: HSI2
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10.16
+  - gdal=3.6.2
+  - sqlite=3.45.3         # added to match GDAL build
+  - libgdal=3.6.2
+  - h5py
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - scikit-learn
+  - scikit-image
+  - opencv
+  - rasterio
+  - pillow
+  - tifffile
+  - ipykernel
+  - jupyterlab
+  - pip
+  - pip:
+  - pip:
+    - torch==2.6.0
+    - torchvision==0.21.0
+    - torchaudio==2.6.0
+    - affine==2.4.0
+    - click
+    - click-plugins
+    - cligj
+    - visdom
+    - fsspec
+    - sympy
+    - imageio
