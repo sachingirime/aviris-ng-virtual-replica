@@ -12,6 +12,7 @@ MESA Lab, University of California, Merced
 [![Dataset](https://img.shields.io/badge/Dataset-Dryad-2C7BB6)](https://doi.org/10.5061/dryad.msbcc2gbt)
 [![Kaggle](https://img.shields.io/badge/Dataset-Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/sachingiri348/aviris-ng-hyperspectral-data)
 [![Model](https://img.shields.io/badge/Model-Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/models/sachingiri348/physics-informed-gan-for-aviris-ng)
+[![Hugging Face](https://img.shields.io/badge/Model-Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/girisachin248/aviris-ng-virtual-replica)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.6-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 
 </div>
@@ -101,7 +102,7 @@ python grss_generation_physics.py --lib_path spe_grss_75.mat --train_epoch 1500
 
 Checkpoints are saved every 100 epochs to `grss_dfc_2018_results/model/`.
 
-**Pretrained model.** The trained generator is available on [Kaggle Models](https://www.kaggle.com/models/sachingiri348/physics-informed-gan-for-aviris-ng). To test without training, place the checkpoint at `grss_dfc_2018_results/model/generator_param_<epoch>.pth` and pass the same `<epoch>` to `--model_epoch`.
+**Pretrained model.** The trained generator is available on [Kaggle Models](https://www.kaggle.com/models/sachingiri348/physics-informed-gan-for-aviris-ng) and [Hugging Face](https://huggingface.co/girisachin248/aviris-ng-virtual-replica). To test without training, place the checkpoint at `grss_dfc_2018_results/model/generator_param_<epoch>.pth` and pass the same `<epoch>` to `--model_epoch`.
 
 **Test.** This writes the synthesized `.tif` cubes, the abundance maps and `performance.txt` (SAM, MPSNR, MSSIM, spectral correlation, FSIM):
 
